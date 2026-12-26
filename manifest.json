@@ -1,0 +1,13 @@
+{
+  "id": "demo",
+  "name": "示例站",
+  "version": "1.0.0",
+  "description": "分类 · 搜索 · 详情 · 播放",
+  "runtime": "js",
+  "api": 1,
+  "adult": false,
+  "hosts": ["demo.com", "www.demo.com", "cdn.demo.com"],
+  "capabilities": ["search"],
+  "baseUrl": "https://demo.com",
+  "allowEmptyCatalog": true
+}
